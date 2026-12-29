@@ -237,9 +237,9 @@ def main() -> None:
 
     if args.launch_gradio:
         sys.path.insert(0, str(PROJECT_ROOT / "huggingface_space"))
-        from app import build_demo
+        from app import demo
 
-        build_demo().launch()
+        demo.launch()
 
 
 if __name__ == "__main__":
