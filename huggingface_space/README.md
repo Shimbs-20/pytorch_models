@@ -1,7 +1,7 @@
 ---
 title: FoodVision Mini Multi-Model Classifier
 emoji: 🍕
-colorFrom: orange
+colorFrom: yellow
 colorTo: red
 sdk: gradio
 sdk_version: 5.12.0
